@@ -7,21 +7,21 @@
       }
 
       body {
-        margin-top: 40px;
         display: flex;
         justify-content: center;
         align-items: center;
         flex-direction: column;
-        gap: 2rem;
+        gap: 1rem;
         background-color: oklch(0 0 4);
+      
       }
 
       h1,
       #gift,
       button {
-        font-size: clamp(1rem, 2rem, 3rem);
+        font-size: 1.5rem;
         font-family: Verdana, Arial, sans-serif;
-        text-transform: uppercase;
+        text-transform: capitalize;
       }
 
       h1,
@@ -45,9 +45,9 @@
       }
 
       #cameraFeed {
-        margin: 4rem auto;
-        width: 30rem;
-        height: 30rem;
+        margin: 1rem auto;
+        width: 25rem;
+        height: 25rem;
         border-radius: 50%;
         object-fit: cover;
       }

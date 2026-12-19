@@ -8,15 +8,13 @@ giftButton.addEventListener("click", () => {
   gift.textContent = "You're ቆንጆ!";
   loveIcon.textContent = "😹";
   catIcon.textContent = "❤️";
-  giftButton.style.fontSize = "5rem";
+  giftButton.style.fontSize = "3rem";
 });
 
 navigator.mediaDevices
-  .getUserMedia({ video: true })
-  .then((stream) => {
+  .getUserMedia({ video: true }).then((stream) => {
     cameraFeed.srcObject = stream;
-  })
-  .catch((error) => {
+  }).catch((error) => {
     console.error("Unable to access your camera.", error);
     window.alert("Something went wrong.");
   });
